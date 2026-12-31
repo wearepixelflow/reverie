@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/banner.svg" alt="Reverie" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Reverie" width="100%"></p>
 
-<p align="center"><img src="assets/demo.gif" alt="Letters forming a heart, then bursting into the word LOVE" width="720"></p>
+<p align="center"><img src="demo.gif" alt="Letters forming a heart, then bursting into the word LOVE" width="720"></p>
 
 <h3 align="center">Drop a photo. Press Enter. Watch it come alive.</h3>
 
@@ -26,7 +26,7 @@ flowchart LR
 
 Download the repo and open `index.html` in Chrome. There is nothing to install or build.
 
-**Live demo with GitHub Pages:** go to *Settings → Pages → Deploy from a branch → main / root*.
+
 
 ## Controls
 
