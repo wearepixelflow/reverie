@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="Verdana,sans-serif">
+<style>
+.d{font:700 14px monospace;fill:#ff4d5a;animation:f 5s linear infinite}
+@keyframes f{0%{transform:translateY(-40px);opacity:0}30%{opacity:.7}100%{transform:translateY(290px);opacity:0}}
+.h{transform-origin:450px 80px;animation:b 1.4s ease-in-out infinite}
+@keyframes b{0%,40%,100%{transform:scale(1)}20%{transform:scale(1.15)}}
+</style>
+<rect width="900" height="260" rx="24" fill="#0b0508"/>
+<g style="opacity:1" transform="translate(293 0)"><text class="d" style="animation-delay:-2.67s">8</text></g>
+<g style="opacity:1" transform="translate(449 0)"><text class="d" style="animation-delay:-1.45s">1</text></g>
+<g style="opacity:1" transform="translate(627 0)"><text class="d" style="animation-delay:-3.00s">1</text></g>
+<g style="opacity:1" transform="translate(609 0)"><text class="d" style="animation-delay:-2.37s">1</text></g>
+<g style="opacity:1" transform="translate(152 0)"><text class="d" style="animation-delay:-2.90s">1</text></g>
+<g style="opacity:1" transform="translate(783 0)"><text class="d" style="animation-delay:-4.18s">0</text></g>
+<g style="opacity:1" transform="translate(454 0)"><text class="d" style="animation-delay:-0.37s">1</text></g>
+<g style="opacity:1" transform="translate(141 0)"><text class="d" style="animation-delay:-2.26s">1</text></g>
+<g style="opacity:1" transform="translate(274 0)"><text class="d" style="animation-delay:-2.22s">1</text></g>
+<g style="opacity:1" transform="translate(321 0)"><text class="d" style="animation-delay:-2.13s">8</text></g>
+<g style="opacity:1" transform="translate(846 0)"><text class="d" style="animation-delay:-1.32s">1</text></g>
+<g style="opacity:1" transform="translate(787 0)"><text class="d" style="animation-delay:-0.91s">0</text></g>
+<g style="opacity:1" transform="translate(705 0)"><text class="d" style="animation-delay:-4.84s">8</text></g>
+<g style="opacity:1" transform="translate(878 0)"><text class="d" style="animation-delay:-2.75s">7</text></g>
+<g style="opacity:1" transform="translate(217 0)"><text class="d" style="animation-delay:-1.22s">1</text></g>
+<g style="opacity:1" transform="translate(44 0)"><text class="d" style="animation-delay:-4.04s">7</text></g>
+<g style="opacity:1" transform="translate(58 0)"><text class="d" style="animation-delay:-2.16s">1</text></g>
+<g style="opacity:1" transform="translate(85 0)"><text class="d" style="animation-delay:-2.83s">1</text></g>
+<g style="opacity:1" transform="translate(65 0)"><text class="d" style="animation-delay:-1.79s">0</text></g>
+<g style="opacity:1" transform="translate(374 0)"><text class="d" style="animation-delay:-1.14s">7</text></g>
+<g style="opacity:1" transform="translate(370 0)"><text class="d" style="animation-delay:-1.32s">8</text></g>
+<g style="opacity:1" transform="translate(635 0)"><text class="d" style="animation-delay:-0.85s">0</text></g>
+<g style="opacity:1" transform="translate(34 0)"><text class="d" style="animation-delay:-4.49s">0</text></g>
+<g style="opacity:1" transform="translate(686 0)"><text class="d" style="animation-delay:-4.34s">8</text></g>
+<g style="opacity:1" transform="translate(594 0)"><text class="d" style="animation-delay:-0.87s">8</text></g>
+<g style="opacity:1" transform="translate(135 0)"><text class="d" style="animation-delay:-4.46s">7</text></g>
+<g style="opacity:1" transform="translate(843 0)"><text class="d" style="animation-delay:-2.60s">8</text></g>
+<g style="opacity:1" transform="translate(482 0)"><text class="d" style="animation-delay:-2.76s">7</text></g>
+<g style="opacity:1" transform="translate(357 0)"><text class="d" style="animation-delay:-3.61s">1</text></g>
+<g style="opacity:1" transform="translate(582 0)"><text class="d" style="animation-delay:-0.03s">1</text></g>
+<g style="opacity:1" transform="translate(665 0)"><text class="d" style="animation-delay:-2.44s">8</text></g>
+<g style="opacity:1" transform="translate(198 0)"><text class="d" style="animation-delay:-0.28s">0</text></g>
+<g style="opacity:1" transform="translate(25 0)"><text class="d" style="animation-delay:-4.42s">1</text></g>
+<g style="opacity:1" transform="translate(46 0)"><text class="d" style="animation-delay:-2.15s">8</text></g>
+<g style="opacity:1" transform="translate(538 0)"><text class="d" style="animation-delay:-0.99s">1</text></g>
+<g style="opacity:1" transform="translate(462 0)"><text class="d" style="animation-delay:-2.58s">0</text></g>
+<g style="opacity:1" transform="translate(809 0)"><text class="d" style="animation-delay:-1.06s">8</text></g>
+<g style="opacity:1" transform="translate(564 0)"><text class="d" style="animation-delay:-4.86s">0</text></g>
+<g style="opacity:1" transform="translate(299 0)"><text class="d" style="animation-delay:-1.18s">7</text></g>
+<g style="opacity:1" transform="translate(816 0)"><text class="d" style="animation-delay:-4.27s">8</text></g>
+<g style="opacity:1" transform="translate(271 0)"><text class="d" style="animation-delay:-4.58s">0</text></g>
+<g style="opacity:1" transform="translate(703 0)"><text class="d" style="animation-delay:-3.33s">8</text></g>
+<g style="opacity:1" transform="translate(300 0)"><text class="d" style="animation-delay:-2.72s">0</text></g>
+<g style="opacity:1" transform="translate(788 0)"><text class="d" style="animation-delay:-2.12s">7</text></g>
+<g style="opacity:1" transform="translate(334 0)"><text class="d" style="animation-delay:-2.31s">1</text></g>
+<g style="opacity:1" transform="translate(681 0)"><text class="d" style="animation-delay:-1.39s">0</text></g>
+<g style="opacity:1" transform="translate(627 0)"><text class="d" style="animation-delay:-2.40s">0</text></g>
+<g style="opacity:1" transform="translate(525 0)"><text class="d" style="animation-delay:-2.86s">8</text></g>
+<g style="opacity:1" transform="translate(421 0)"><text class="d" style="animation-delay:-3.86s">0</text></g>
+<g style="opacity:1" transform="translate(580 0)"><text class="d" style="animation-delay:-2.57s">0</text></g>
+<g style="opacity:1" transform="translate(86 0)"><text class="d" style="animation-delay:-0.54s">0</text></g>
+<g style="opacity:1" transform="translate(345 0)"><text class="d" style="animation-delay:-2.25s">8</text></g>
+<g style="opacity:1" transform="translate(86 0)"><text class="d" style="animation-delay:-4.42s">0</text></g>
+<g style="opacity:1" transform="translate(173 0)"><text class="d" style="animation-delay:-0.88s">0</text></g>
+<g style="opacity:1" transform="translate(526 0)"><text class="d" style="animation-delay:-3.00s">8</text></g>
+<g style="opacity:1" transform="translate(562 0)"><text class="d" style="animation-delay:-2.36s">0</text></g>
+<g style="opacity:1" transform="translate(169 0)"><text class="d" style="animation-delay:-3.29s">7</text></g>
+<g style="opacity:1" transform="translate(818 0)"><text class="d" style="animation-delay:-3.92s">7</text></g>
+<g style="opacity:1" transform="translate(838 0)"><text class="d" style="animation-delay:-0.72s">0</text></g>
+<g style="opacity:1" transform="translate(624 0)"><text class="d" style="animation-delay:-1.00s">8</text></g>
+
+<path class="h" fill="#ff3b4e" d="M450 115C380 70 405 30 430 40Q445 45 450 62Q455 45 470 40C495 30 520 70 450 115Z"/>
+<text x="450" y="185" text-anchor="middle" font-size="60" font-weight="700" fill="#fff" letter-spacing="6">REVERIE</text>
+<text x="450" y="222" text-anchor="middle" font-size="18" fill="#ffb3ba">Your photo, rebuilt from thousands of living digits</text>
+</svg>
